@@ -1,0 +1,10 @@
+venv
+.venv
+.env
+.env-non-dev
+.env-render
+__pycache__
+.idea
+.pytest_cache
+.DS_Store
+# *.ipynb*
